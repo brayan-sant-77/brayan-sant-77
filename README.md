@@ -4,8 +4,6 @@
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/_brayanzxn/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](bo25980@gmail.com)
 
-![Brayan GitHub stats](https://github-readme-stats.vercel.app/api?username=brayan-sant-77&show_icons=true&theme=dracula)
-
 ## Tecnologias que eu utilizo
 
 <img
